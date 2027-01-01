@@ -120,8 +120,8 @@ With Mau, you can deploy your application in just a few clicks, allowing you to 
 
 ## Stay in touch
 
-- Author - [Abu Sayaf](https://www.abusayaf.tech/)
-- Website - [https://www.abusayaf.tech/)
+- Author - [Abu Sayaf](https://abusayaf.online/)
+- Website - [abusayaf.online](https://abusayaf.online/)
 - Facebook - [@abusayaftech](https://www.facebook.com/abusayaftech)
 
 ## License
